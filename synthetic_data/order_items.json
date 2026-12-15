@@ -4,7 +4,7 @@
     "order_id": "ORD-1024",
     "product_id": "PROD-101",
     "quantity": 500,
-    "fulfilled_quantity": 0
+    "fulfilled_quantity": 400
   },
   {
     "id": 2,
@@ -32,7 +32,7 @@
     "order_id": "ORD-1035",
     "product_id": "PROD-108",
     "quantity": 70,
-    "fulfilled_quantity": 0
+    "fulfilled_quantity": 20
   },
   {
     "id": 6,

@@ -1,1 +1,207 @@
-[]
+[
+  {
+    "id": "APR-7322C3799F",
+    "incident_id": "INC-1001",
+    "status": "APPROVED",
+    "selected_option": "HYBRID_TRANSFER_SUPPLIER_SUP-003",
+    "option_snapshot": {
+      "option_id": "HYBRID_TRANSFER_SUPPLIER_SUP-003",
+      "strategy": "HYBRID_TRANSFER_SUPPLIER",
+      "title": "Hybrid: warehouse transfer + RapidTech Express Logistics",
+      "description": "Transfer 100 units to WH-001 and buy 100 units from SUP-003.",
+      "feasible": true,
+      "plan": {
+        "transfers": [
+          {
+            "source": "WH-002",
+            "destination": "WH-001",
+            "quantity": 100,
+            "unit_cost": 18.0,
+            "lead_days": 1,
+            "cost": 1800.0
+          }
+        ],
+        "procurement": {
+          "supplier_id": "SUP-003",
+          "supplier_name": "RapidTech Express Logistics",
+          "quantity": 100,
+          "unit_price": 2304.0,
+          "premium_pct": 0.28,
+          "lead_days": 1,
+          "total_cost": 230400.0
+        },
+        "wait_purchase_order_id": null,
+        "partial_shipment": false,
+        "on_time_quantity": 500,
+        "late_quantity": 0,
+        "reservation_preview": {
+          "ORD-1024": 400
+        }
+      },
+      "cost_breakdown": {
+        "procurement": 230400.0,
+        "transfer": 1800.0,
+        "sla_penalty": 0.0,
+        "total": 232200.0
+      },
+      "cost": 232200.0,
+      "delivery_days": 1.0,
+      "late_days": 0,
+      "on_time_fraction": 1.0,
+      "reliability": 0.88,
+      "risk_points": 30.0,
+      "supplier_id": "SUP-003",
+      "transfer_quantity": 100,
+      "transfer_warehouse_id": "WH-002",
+      "rescue_quantity": 100,
+      "scores": {
+        "cost_efficiency": 50.8,
+        "delivery_feasibility": 100.0,
+        "supplier_reliability": 88.0,
+        "customer_impact": 100.0,
+        "operational_risk": 70.0
+      },
+      "weighted_contributions": {
+        "cost_efficiency": 12.7,
+        "delivery_feasibility": 25.0,
+        "supplier_reliability": 13.2,
+        "customer_impact": 20.0,
+        "operational_risk": 10.5
+      },
+      "total_score": 81.4
+    },
+    "workflow_thread_id": "rescue-INC-1001",
+    "reviewer_notes": "",
+    "rejection_count": 0,
+    "created_at": "2026-12-15 07:10:35.294905",
+    "decided_at": "2026-12-15 07:11:10.101968"
+  },
+  {
+    "id": "APR-716B50237C",
+    "incident_id": "INC-1043",
+    "status": "REJECTED",
+    "selected_option": "SUPPLIER_SUP-004",
+    "option_snapshot": {
+      "option_id": "SUPPLIER_SUP-004",
+      "strategy": "ALT_SUPPLIER",
+      "title": "Alternative supplier: Ironclad Server Systems",
+      "description": "Buy 50 units from SUP-004 (lead time 1 day(s)); no stock transfers.",
+      "feasible": true,
+      "plan": {
+        "transfers": [],
+        "procurement": {
+          "supplier_id": "SUP-004",
+          "supplier_name": "Ironclad Server Systems",
+          "quantity": 50,
+          "unit_price": 2102.5,
+          "premium_pct": 0.45,
+          "lead_days": 1,
+          "total_cost": 105125.0
+        },
+        "wait_purchase_order_id": null,
+        "partial_shipment": false,
+        "on_time_quantity": 70,
+        "late_quantity": 0,
+        "reservation_preview": {
+          "ORD-1035": 20
+        }
+      },
+      "cost_breakdown": {
+        "procurement": 105125.0,
+        "transfer": 0.0,
+        "sla_penalty": 0.0,
+        "total": 105125.0
+      },
+      "cost": 105125.0,
+      "delivery_days": 1.0,
+      "late_days": 0,
+      "on_time_fraction": 1.0,
+      "reliability": 0.9,
+      "risk_points": 20.0,
+      "supplier_id": "SUP-004",
+      "transfer_quantity": 0,
+      "transfer_warehouse_id": null,
+      "rescue_quantity": 50,
+      "scores": {
+        "cost_efficiency": 0.0,
+        "delivery_feasibility": 100.0,
+        "supplier_reliability": 90.0,
+        "customer_impact": 100.0,
+        "operational_risk": 80.0
+      },
+      "weighted_contributions": {
+        "cost_efficiency": 0.0,
+        "delivery_feasibility": 25.0,
+        "supplier_reliability": 13.5,
+        "customer_impact": 20.0,
+        "operational_risk": 12.0
+      },
+      "total_score": 70.5
+    },
+    "workflow_thread_id": "rescue-INC-1043",
+    "reviewer_notes": "Too expensive for the customer",
+    "rejection_count": 1,
+    "created_at": "2026-12-15 07:12:25.289726",
+    "decided_at": "2026-12-15 07:12:59.190815"
+  },
+  {
+    "id": "APR-ACD1AB908B",
+    "incident_id": "INC-1043",
+    "status": "APPROVED",
+    "selected_option": "WAIT_PRIMARY",
+    "option_snapshot": {
+      "option_id": "WAIT_PRIMARY",
+      "strategy": "WAIT_PRIMARY",
+      "title": "Wait for primary supplier and absorb SLA exposure",
+      "description": "Hold fulfilment until PO-003 from SUP-001 arrives.",
+      "feasible": true,
+      "plan": {
+        "transfers": [],
+        "procurement": null,
+        "wait_purchase_order_id": "PO-003",
+        "partial_shipment": false,
+        "on_time_quantity": 0,
+        "late_quantity": 70,
+        "reservation_preview": {
+          "ORD-1035": 20
+        }
+      },
+      "cost_breakdown": {
+        "procurement": 0.0,
+        "transfer": 0.0,
+        "sla_penalty": 10500.0,
+        "total": 10500.0
+      },
+      "cost": 10500.0,
+      "delivery_days": 4.99,
+      "late_days": 3,
+      "on_time_fraction": 0.0,
+      "reliability": 0.68,
+      "risk_points": 40.0,
+      "supplier_id": "SUP-001",
+      "transfer_quantity": 0,
+      "transfer_warehouse_id": null,
+      "rescue_quantity": 0,
+      "scores": {
+        "cost_efficiency": 100.0,
+        "delivery_feasibility": 40.0,
+        "supplier_reliability": 68.0,
+        "customer_impact": 0.0,
+        "operational_risk": 60.0
+      },
+      "weighted_contributions": {
+        "cost_efficiency": 25.0,
+        "delivery_feasibility": 10.0,
+        "supplier_reliability": 10.2,
+        "customer_impact": 0.0,
+        "operational_risk": 9.0
+      },
+      "total_score": 54.2
+    },
+    "workflow_thread_id": "rescue-INC-1043",
+    "reviewer_notes": "",
+    "rejection_count": 0,
+    "created_at": "2026-12-15 07:12:59.255305",
+    "decided_at": "2026-12-15 07:13:43.817795"
+  }
+]

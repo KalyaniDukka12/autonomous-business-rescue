@@ -1,2 +1,21 @@
 id,incident_id,agent,action,details,created_at
-1,INC-1001,data,SCENARIO_TRIGGERED,"{'scenario_id': 'SCENARIO_1', 'incident_ids': ['INC-1001']}",2026-12-14 16:27:28.077300
+1,,monitoring,INCIDENT_SCAN,"{'detected_count': 0, 'anomalous_suppliers': ['SUP-001']}",2026-12-15 07:10:15.696027
+2,INC-1001,data,SCENARIO_TRIGGERED,"{'scenario_id': 'SCENARIO_1', 'incident_ids': ['INC-1001']}",2026-12-15 07:10:20.276086
+3,,monitoring,INCIDENT_SCAN,"{'detected_count': 1, 'anomalous_suppliers': ['SUP-001']}",2026-12-15 07:10:30.244904
+4,INC-1001,investigation,EVIDENCE_BUILT,"{'evidence_count': 7, 'shortage': 100, 'narrative_source': 'deterministic'}",2026-12-15 07:10:35.274787
+5,INC-1001,decision,OPTIONS_SCORED,"{'approval_id': 'APR-7322C3799F', 'recommended': 'HYBRID_TRANSFER_SUPPLIER_SUP-003', 'escalation_required': False, 'option_count': 6, 'weights_source': 'business_rules', 'narrative_source': 'deterministic'}",2026-12-15 07:10:35.304587
+6,INC-1001,human_approval,APPROVAL_DECIDED,"{'approval_id': 'APR-7322C3799F', 'decision': 'APPROVED', 'reviewer_notes': '', 'option': 'HYBRID_TRANSFER_SUPPLIER_SUP-003'}",2026-12-15 07:11:10.121236
+7,INC-1001,execution,ACTION_EXECUTED,"{'execution_id': 'EXE-7322C3799F', 'option_id': 'HYBRID_TRANSFER_SUPPLIER_SUP-003', 'purchase_order_id': 'PO-RESCUE-INC-1001', 'reserved_quantity': 400}",2026-12-15 07:11:10.209670
+8,INC-1001,communication,DRAFTS_CREATED,"{'draft_count': 4, 'sources': ['deterministic'], 'emails_sent': 0}",2026-12-15 07:11:10.238052
+9,INC-1001,learning,LESSONS_RECORDED,"{'history_id': 'HIST-INC-1001', 'similar_count': 4, 'recommendation_source': 'deterministic'}",2026-12-15 07:11:10.719167
+10,INC-1043,data,SCENARIO_TRIGGERED,"{'scenario_id': 'SCENARIO_3', 'incident_ids': ['INC-1043']}",2026-12-15 07:12:08.700406
+11,,monitoring,INCIDENT_SCAN,"{'detected_count': 1, 'anomalous_suppliers': ['SUP-001']}",2026-12-15 07:12:21.355602
+12,INC-1043,investigation,EVIDENCE_BUILT,"{'evidence_count': 7, 'shortage': 50, 'narrative_source': 'deterministic'}",2026-12-15 07:12:25.267406
+13,INC-1043,decision,OPTIONS_SCORED,"{'approval_id': 'APR-716B50237C', 'recommended': 'SUPPLIER_SUP-004', 'escalation_required': False, 'option_count': 2, 'weights_source': 'business_rules', 'narrative_source': 'deterministic'}",2026-12-15 07:12:25.299267
+14,INC-1043,human_approval,APPROVAL_DECIDED,"{'approval_id': 'APR-716B50237C', 'decision': 'REJECTED', 'reviewer_notes': 'Too expensive for the customer', 'option': 'SUPPLIER_SUP-004'}",2026-12-15 07:12:59.206608
+15,INC-1043,decision,OPTIONS_SCORED,"{'approval_id': 'APR-ACD1AB908B', 'recommended': 'WAIT_PRIMARY', 'escalation_required': False, 'option_count': 1, 'weights_source': 'business_rules', 'narrative_source': 'deterministic'}",2026-12-15 07:12:59.264730
+16,INC-1043,human_approval,APPROVAL_DECIDED,"{'approval_id': 'APR-ACD1AB908B', 'decision': 'APPROVED', 'reviewer_notes': '', 'option': 'WAIT_PRIMARY'}",2026-12-15 07:13:43.827813
+17,INC-1043,execution,ACTION_EXECUTED,"{'execution_id': 'EXE-ACD1AB908B', 'option_id': 'WAIT_PRIMARY', 'purchase_order_id': None, 'reserved_quantity': 20}",2026-12-15 07:13:43.888440
+18,INC-1043,communication,DRAFTS_CREATED,"{'draft_count': 4, 'sources': ['deterministic'], 'emails_sent': 0}",2026-12-15 07:13:48.648212
+19,INC-1043,learning,LESSONS_RECORDED,"{'history_id': 'HIST-INC-1043', 'similar_count': 5, 'recommendation_source': 'deterministic'}",2026-12-15 07:13:48.686623
+20,INC-1045,data,SCENARIO_TRIGGERED,"{'scenario_id': 'SCENARIO_5', 'incident_ids': ['INC-1045']}",2026-12-15 07:14:32.338785

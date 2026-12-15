@@ -3,14 +3,14 @@
     "id": 1,
     "product_id": "PROD-101",
     "warehouse_id": "WH-001",
-    "quantity": 300,
-    "reserved_quantity": 0
+    "quantity": 400,
+    "reserved_quantity": 400
   },
   {
     "id": 2,
     "product_id": "PROD-101",
     "warehouse_id": "WH-002",
-    "quantity": 100,
+    "quantity": 0,
     "reserved_quantity": 0
   },
   {
@@ -46,7 +46,7 @@
     "product_id": "PROD-108",
     "warehouse_id": "WH-001",
     "quantity": 20,
-    "reserved_quantity": 0
+    "reserved_quantity": 20
   },
   {
     "id": 8,

@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": 1,
+    "execution_id": "EXE-7322C3799F",
+    "order_id": "ORD-1024",
+    "product_id": "PROD-101",
+    "warehouse_id": "WH-001",
+    "quantity": 400,
+    "status": "RESERVED"
+  },
+  {
+    "id": 2,
+    "execution_id": "EXE-ACD1AB908B",
+    "order_id": "ORD-1035",
+    "product_id": "PROD-108",
+    "warehouse_id": "WH-001",
+    "quantity": 20,
+    "status": "RESERVED"
+  }
+]

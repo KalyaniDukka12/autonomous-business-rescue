@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": 1,
+    "execution_id": "EXE-7322C3799F",
+    "product_id": "PROD-101",
+    "source_warehouse_id": "WH-002",
+    "destination_warehouse_id": "WH-001",
+    "quantity": 100,
+    "cost": 1800.0,
+    "status": "COMPLETED"
+  }
+]

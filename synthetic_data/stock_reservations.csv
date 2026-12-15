@@ -1,1 +1,3 @@
 id,execution_id,order_id,product_id,warehouse_id,quantity,status
+1,EXE-7322C3799F,ORD-1024,PROD-101,WH-001,400,RESERVED
+2,EXE-ACD1AB908B,ORD-1035,PROD-108,WH-001,20,RESERVED

@@ -14,7 +14,7 @@
       "delay_days": 4,
       "on_time": false
     },
-    "resolved_at": "2026-05-18 16:27:20.157974"
+    "resolved_at": "2026-05-19 06:57:56.068512"
   },
   {
     "id": "HIST-0902",
@@ -31,7 +31,7 @@
       "delay_days": 3,
       "on_time": false
     },
-    "resolved_at": "2026-07-07 16:27:20.157974"
+    "resolved_at": "2026-07-08 06:57:56.068512"
   },
   {
     "id": "HIST-0903",
@@ -48,7 +48,7 @@
       "delay_days": 0,
       "on_time": true
     },
-    "resolved_at": "2026-08-16 16:27:20.157974"
+    "resolved_at": "2026-08-17 06:57:56.068512"
   },
   {
     "id": "HIST-0904",
@@ -65,7 +65,7 @@
       "delay_days": 3,
       "on_time": false
     },
-    "resolved_at": "2026-09-10 16:27:20.157974"
+    "resolved_at": "2026-09-11 06:57:56.068512"
   },
   {
     "id": "HIST-0905",
@@ -82,7 +82,7 @@
       "delay_days": 0,
       "on_time": false
     },
-    "resolved_at": "2026-10-05 16:27:20.157974"
+    "resolved_at": "2026-10-06 06:57:56.068512"
   },
   {
     "id": "HIST-0906",
@@ -99,7 +99,7 @@
       "delay_days": 3,
       "on_time": false
     },
-    "resolved_at": "2026-10-30 16:27:20.157974"
+    "resolved_at": "2026-10-31 06:57:56.068512"
   },
   {
     "id": "HIST-0907",
@@ -116,7 +116,7 @@
       "delay_days": 1,
       "on_time": false
     },
-    "resolved_at": "2026-11-14 16:27:20.157974"
+    "resolved_at": "2026-11-15 06:57:56.068512"
   },
   {
     "id": "HIST-0908",
@@ -133,6 +133,46 @@
       "delay_days": 3,
       "on_time": true
     },
-    "resolved_at": "2026-11-30 16:27:20.157974"
+    "resolved_at": "2026-12-01 06:57:56.068512"
+  },
+  {
+    "id": "HIST-INC-1001",
+    "incident_id": "INC-1001",
+    "supplier_id": "SUP-001",
+    "product_id": "PROD-101",
+    "summary": "Pacific Rim Components Ltd (SUP-001) delayed purchase order PO-001 by 3 days affecting ProBook X1 Enterprise Laptop (SKU-ENT-LTP-X1) shipment and customer orders INC-1001; strategy HYBRID_TRANSFER_SUPPLIER",
+    "resolution": "Executed Hybrid: warehouse transfer + RapidTech Express Logistics",
+    "selected_strategy": "HYBRID_TRANSFER_SUPPLIER",
+    "estimated_cost": 232200.0,
+    "actual_cost": 232200.0,
+    "resolution_hours": 0.01,
+    "supplier_outcome": {
+      "supplier_id": "SUP-001",
+      "reliability_score": 0.68,
+      "anomaly_severity": "CRITICAL",
+      "delay_days": 0,
+      "on_time": true
+    },
+    "resolved_at": "2026-12-15 07:11:10.699679"
+  },
+  {
+    "id": "HIST-INC-1043",
+    "incident_id": "INC-1043",
+    "supplier_id": "SUP-001",
+    "product_id": "PROD-108",
+    "summary": "Pacific Rim Components Ltd (SUP-001) delayed purchase order PO-003 by 3 days affecting 42U Server Cabinet (SKU-ENT-SRV-C42) shipment and customer orders INC-1043; strategy WAIT_PRIMARY",
+    "resolution": "Executed Wait for primary supplier and absorb SLA exposure",
+    "selected_strategy": "WAIT_PRIMARY",
+    "estimated_cost": 10500.0,
+    "actual_cost": 10500.0,
+    "resolution_hours": 0.03,
+    "supplier_outcome": {
+      "supplier_id": "SUP-001",
+      "reliability_score": 0.68,
+      "anomaly_severity": "CRITICAL",
+      "delay_days": 3,
+      "on_time": false
+    },
+    "resolved_at": "2026-12-15 07:13:48.673328"
   }
 ]

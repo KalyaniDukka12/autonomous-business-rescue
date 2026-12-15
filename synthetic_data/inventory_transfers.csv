@@ -1,1 +1,2 @@
 id,execution_id,product_id,source_warehouse_id,destination_warehouse_id,quantity,cost,status
+1,EXE-7322C3799F,PROD-101,WH-002,WH-001,100,1800.0,COMPLETED

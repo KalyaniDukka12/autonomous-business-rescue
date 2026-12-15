@@ -2,8 +2,8 @@
   {
     "id": "ORD-1024",
     "customer_name": "GlobalFin Bank Corp",
-    "order_date": "2026-12-13 16:27:20.157974",
-    "expected_delivery_date": "2026-12-15 16:27:20.157974",
+    "order_date": "2026-12-14 06:57:56.068512",
+    "expected_delivery_date": "2026-12-16 06:57:56.068512",
     "status": "OPEN",
     "sla_penalty_per_day": 4500.0,
     "fulfillment_warehouse_id": "WH-001"
@@ -11,8 +11,8 @@
   {
     "id": "ORD-1025",
     "customer_name": "CloudScale Data Centers",
-    "order_date": "2026-12-13 16:27:20.157974",
-    "expected_delivery_date": "2026-12-16 16:27:20.157974",
+    "order_date": "2026-12-14 06:57:56.068512",
+    "expected_delivery_date": "2026-12-17 06:57:56.068512",
     "status": "OPEN",
     "sla_penalty_per_day": 1200.0,
     "fulfillment_warehouse_id": "WH-001"
@@ -20,8 +20,8 @@
   {
     "id": "ORD-1028",
     "customer_name": "Apex Health Network",
-    "order_date": "2026-12-13 16:27:20.157974",
-    "expected_delivery_date": "2026-12-16 16:27:20.157974",
+    "order_date": "2026-12-14 06:57:56.068512",
+    "expected_delivery_date": "2026-12-17 06:57:56.068512",
     "status": "OPEN",
     "sla_penalty_per_day": 1800.0,
     "fulfillment_warehouse_id": "WH-001"
@@ -29,8 +29,8 @@
   {
     "id": "ORD-1031",
     "customer_name": "GlobalFin Bank Corp",
-    "order_date": "2026-12-13 16:27:20.157974",
-    "expected_delivery_date": "2026-12-16 16:27:20.157974",
+    "order_date": "2026-12-14 06:57:56.068512",
+    "expected_delivery_date": "2026-12-17 06:57:56.068512",
     "status": "OPEN",
     "sla_penalty_per_day": 1500.0,
     "fulfillment_warehouse_id": "WH-001"
@@ -38,8 +38,8 @@
   {
     "id": "ORD-1035",
     "customer_name": "CloudScale Data Centers",
-    "order_date": "2026-12-13 16:27:20.157974",
-    "expected_delivery_date": "2026-12-16 16:27:20.157974",
+    "order_date": "2026-12-14 06:57:56.068512",
+    "expected_delivery_date": "2026-12-17 06:57:56.068512",
     "status": "OPEN",
     "sla_penalty_per_day": 3500.0,
     "fulfillment_warehouse_id": "WH-001"
@@ -47,8 +47,8 @@
   {
     "id": "ORD-1040",
     "customer_name": "Apex Health Network",
-    "order_date": "2026-12-13 16:27:20.157974",
-    "expected_delivery_date": "2026-12-16 16:27:20.157974",
+    "order_date": "2026-12-14 06:57:56.068512",
+    "expected_delivery_date": "2026-12-17 06:57:56.068512",
     "status": "OPEN",
     "sla_penalty_per_day": 900.0,
     "fulfillment_warehouse_id": "WH-001"
@@ -56,8 +56,8 @@
   {
     "id": "ORD-1045",
     "customer_name": "GlobalFin Bank Corp",
-    "order_date": "2026-12-13 16:27:20.157974",
-    "expected_delivery_date": "2026-12-16 16:27:20.157974",
+    "order_date": "2026-12-14 06:57:56.068512",
+    "expected_delivery_date": "2026-12-17 06:57:56.068512",
     "status": "OPEN",
     "sla_penalty_per_day": 8000.0,
     "fulfillment_warehouse_id": "WH-001"

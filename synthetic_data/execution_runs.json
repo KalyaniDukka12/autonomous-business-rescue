@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "id": "EXE-7322C3799F",
+    "approval_id": "APR-7322C3799F",
+    "incident_id": "INC-1001",
+    "option_id": "HYBRID_TRANSFER_SUPPLIER_SUP-003",
+    "status": "COMPLETED",
+    "steps": [
+      {
+        "step": "transfer",
+        "source": "WH-002",
+        "destination": "WH-001",
+        "quantity": 100,
+        "cost": 1800.0
+      },
+      {
+        "step": "purchase_order",
+        "purchase_order_id": "PO-RESCUE-INC-1001",
+        "supplier_id": "SUP-003",
+        "quantity": 100
+      },
+      {
+        "step": "reserve",
+        "order_id": "ORD-1024",
+        "warehouse_id": "WH-001",
+        "quantity": 400
+      }
+    ],
+    "error": null,
+    "started_at": "2026-12-15 07:11:10.156924",
+    "finished_at": "2026-12-15 07:11:10.195615"
+  },
+  {
+    "id": "EXE-ACD1AB908B",
+    "approval_id": "APR-ACD1AB908B",
+    "incident_id": "INC-1043",
+    "option_id": "WAIT_PRIMARY",
+    "status": "COMPLETED",
+    "steps": [
+      {
+        "step": "reserve",
+        "order_id": "ORD-1035",
+        "warehouse_id": "WH-001",
+        "quantity": 20
+      },
+      {
+        "step": "wait_for_purchase_order",
+        "purchase_order_id": "PO-003",
+        "note": "No new purchase order created; relying on the existing delayed order."
+      }
+    ],
+    "error": null,
+    "started_at": "2026-12-15 07:13:43.860552",
+    "finished_at": "2026-12-15 07:13:43.881517"
+  }
+]
