@@ -1,0 +1,32 @@
+[
+  {
+    "id": "PROD-101",
+    "name": "ProBook X1 Enterprise Laptop (SKU-ENT-LTP-X1)",
+    "unit_cost": 1800.0,
+    "category": "Computing"
+  },
+  {
+    "id": "PROD-102",
+    "name": "UltraSharp 4K Enterprise Monitor (SKU-ENT-MON-4K)",
+    "unit_cost": 620.0,
+    "category": "Displays"
+  },
+  {
+    "id": "PROD-108",
+    "name": "42U Server Cabinet (SKU-ENT-SRV-C42)",
+    "unit_cost": 1450.0,
+    "category": "Infrastructure"
+  },
+  {
+    "id": "PROD-112",
+    "name": "Industrial Barcode Scanner (SKU-ENT-SCN-I7)",
+    "unit_cost": 480.0,
+    "category": "Operations"
+  },
+  {
+    "id": "PROD-115",
+    "name": "AI Tensor Accelerator (SKU-ENT-GPU-T9)",
+    "unit_cost": 9200.0,
+    "category": "Computing"
+  }
+]

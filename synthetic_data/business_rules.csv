@@ -1,0 +1,26 @@
+id,name,value,description
+MAX_DELAY,Maximum acceptable supplier delay (days),2.0,Purchase-order delays above this raise a disruption.
+TRANSFER_COST,Inter-warehouse freight per unit (USD),18.0,Cost charged for every unit moved between hubs.
+TRANSFER_LEAD_DAYS,Inter-warehouse transfer lead time (days),1.0,Days for stock to arrive at the destination hub.
+DONOR_RETAIN_UNITS,Units a donor hub must keep,0.0,Stock a hub keeps back when donating to another hub.
+MAX_TRANSFER_UNITS,Maximum units per transfer plan,1000.0,Upper bound on units moved for one rescue.
+ON_TIME_TOLERANCE_HOURS,On-time tolerance (hours),2.0,Slack when comparing lead times with a due date.
+INTERNAL_RELIABILITY,Internal transfer reliability (0-1),0.98,Reliability assumed for stock already inside the network.
+WEIGHT_COST,Decision weight: cost efficiency,0.25,Share of the final score.
+WEIGHT_FEASIBILITY,Decision weight: delivery feasibility,0.25,Share of the final score.
+WEIGHT_RELIABILITY,Decision weight: supplier reliability,0.15,Share of the final score.
+WEIGHT_CUSTOMER,Decision weight: customer impact,0.2,Share of the final score.
+WEIGHT_RISK,Decision weight: operational risk,0.15,Share of the final score.
+LATE_DAY_SCORE_PENALTY,Delivery score lost per late day (points),20.0,Used by delivery feasibility scoring.
+RISK_TRANSFER_LEG,Risk points per transfer leg,10.0,Operational complexity of moving stock.
+RISK_EXTERNAL_PROCUREMENT,Risk points for external procurement,20.0,Dependence on a supplier commitment.
+RISK_SPLIT_SHIPMENT,Risk points for a split shipment,15.0,Two deliveries to coordinate.
+RISK_DELAYED_PO_DEPENDENCY,Risk points when relying on a delayed PO,40.0,Supply already behind schedule.
+SPLIT_PRORATE_PENALTY,Prorate SLA penalty on split shipments (1/0),1.0,Penalty applies to the late share of the order.
+ANOMALY_MIN_SAMPLES,Minimum baseline samples for z-score,6.0,Below this no statistical anomaly is raised.
+ANOMALY_Z_THRESHOLD,z-score that flags an anomaly,2.0,HIGH severity from this value.
+ANOMALY_Z_CRITICAL,z-score for critical anomaly,3.0,CRITICAL severity from this value.
+ANOMALY_MIN_ABS_DELTA,Minimum delay-rate increase to flag,0.05,Guards against flat baselines (zero std-dev).
+SIMILARITY_MIN_SCORE,Minimum TF-IDF similarity to report,0.1,Cosine similarity cut-off for similar incidents.
+PRIORITY_FINANCIAL_SCALE,Daily SLA exposure that maxes the financial score (USD),8000.0,Used by the rescue priority score.
+PRIORITY_TIME_HORIZON_HOURS,Hours-to-due horizon for time sensitivity,96.0,Orders due sooner score higher.

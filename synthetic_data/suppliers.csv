@@ -1,0 +1,5 @@
+id,name,reliability_score,expedite_premium_pct,lead_time_days,active
+SUP-001,Pacific Rim Components Ltd,0.68,0.0,4,True
+SUP-002,Midwest Domestic Supply Co,0.93,0.15,2,True
+SUP-003,RapidTech Express Logistics,0.88,0.28,1,True
+SUP-004,Ironclad Server Systems,0.9,0.45,1,True

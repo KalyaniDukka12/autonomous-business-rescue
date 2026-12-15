@@ -1,0 +1,41 @@
+[
+  {
+    "id": "PO-001",
+    "supplier_id": "SUP-001",
+    "product_id": "PROD-101",
+    "quantity": 200,
+    "order_date": "2026-12-09 16:27:20.157974",
+    "expected_delivery_date": "2026-12-17 16:27:20.157974",
+    "status": "DELAYED",
+    "delay_days": 3,
+    "purpose": "REPLENISHMENT",
+    "unit_price": null,
+    "execution_id": null
+  },
+  {
+    "id": "PO-002",
+    "supplier_id": "SUP-001",
+    "product_id": "PROD-102",
+    "quantity": 200,
+    "order_date": "2026-12-10 16:27:20.157974",
+    "expected_delivery_date": "2026-12-17 16:27:20.157974",
+    "status": "DELAYED",
+    "delay_days": 3,
+    "purpose": "REPLENISHMENT",
+    "unit_price": null,
+    "execution_id": null
+  },
+  {
+    "id": "PO-003",
+    "supplier_id": "SUP-001",
+    "product_id": "PROD-108",
+    "quantity": 50,
+    "order_date": "2026-12-08 16:27:20.157974",
+    "expected_delivery_date": "2026-12-19 16:27:20.157974",
+    "status": "DELAYED",
+    "delay_days": 3,
+    "purpose": "REPLENISHMENT",
+    "unit_price": null,
+    "execution_id": null
+  }
+]

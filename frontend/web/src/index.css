@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 226 71% 40%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 94%;
+    --secondary-foreground: 222 47% 15%;
+    --muted: 220 14% 95%;
+    --muted-foreground: 220 9% 44%;
+    --accent: 226 70% 96%;
+    --accent-foreground: 226 71% 32%;
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 89%;
+    --input: 220 13% 86%;
+    --ring: 226 71% 50%;
+    --radius: 0.625rem;
+    --sidebar: 222 47% 11%;
+    --sidebar-foreground: 214 32% 91%;
+    --sidebar-muted: 215 20% 60%;
+    --sidebar-accent: 223 40% 20%;
+  }
+  * { @apply border-border; }
+  html { -webkit-font-smoothing: antialiased; scrollbar-gutter: stable; }
+  body { @apply bg-background text-foreground font-sans text-sm; font-feature-settings: "cv11", "ss01"; }
+  h1, h2, h3, h4 { @apply tracking-tight; }
+}
+
+@layer utilities {
+  .tabular { font-variant-numeric: tabular-nums; }
+  .scrollbar-thin { scrollbar-width: thin; }
+}
+
+/* Page entrance: short fade so route changes feel deliberate, never jumpy. */
+@keyframes page-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.page-in { animation: page-in 180ms ease-out both; }
+@media (prefers-reduced-motion: reduce) { .page-in { animation: none; } }
+
+/* Workflow timeline: vertical by default, horizontal only when its own
+   container is wide enough (container query, not viewport), so it never
+   overlaps inside narrow columns. */
+.wf-wrap { container-type: inline-size; }
+.wf-steps { display: grid; gap: 0.25rem; }
+.wf-line { left: 17px; top: 2.25rem; width: 2px; height: calc(100% - 2.25rem + 0.25rem); }
+@container (min-width: 820px) {
+  .wf-steps { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0; }
+  .wf-step { flex-direction: column; align-items: center; gap: 0.5rem; padding: 0 0.25rem; text-align: center; }
+  .wf-line { left: calc(50% + 22px); top: 17px; width: calc(100% - 44px); height: 2px; }
+  .wf-body { padding-bottom: 0; width: 100%; }
+  .wf-badges { justify-content: center; }
+  .wf-summary { margin-left: auto; margin-right: auto; max-width: 150px;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+}
+
+/* Identifiers in table cells never break mid-ID (tables scroll horizontally instead). */
+td:not([colspan]) .font-mono:not([class*="whitespace-"]):not([class*="break-"]),
+td.font-mono:not([colspan]):not([class*="whitespace-"]) { white-space: nowrap; }

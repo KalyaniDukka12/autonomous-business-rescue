@@ -1,0 +1,152 @@
+[
+  {
+    "id": "MAX_DELAY",
+    "name": "Maximum acceptable supplier delay (days)",
+    "value": 2.0,
+    "description": "Purchase-order delays above this raise a disruption."
+  },
+  {
+    "id": "TRANSFER_COST",
+    "name": "Inter-warehouse freight per unit (USD)",
+    "value": 18.0,
+    "description": "Cost charged for every unit moved between hubs."
+  },
+  {
+    "id": "TRANSFER_LEAD_DAYS",
+    "name": "Inter-warehouse transfer lead time (days)",
+    "value": 1.0,
+    "description": "Days for stock to arrive at the destination hub."
+  },
+  {
+    "id": "DONOR_RETAIN_UNITS",
+    "name": "Units a donor hub must keep",
+    "value": 0.0,
+    "description": "Stock a hub keeps back when donating to another hub."
+  },
+  {
+    "id": "MAX_TRANSFER_UNITS",
+    "name": "Maximum units per transfer plan",
+    "value": 1000.0,
+    "description": "Upper bound on units moved for one rescue."
+  },
+  {
+    "id": "ON_TIME_TOLERANCE_HOURS",
+    "name": "On-time tolerance (hours)",
+    "value": 2.0,
+    "description": "Slack when comparing lead times with a due date."
+  },
+  {
+    "id": "INTERNAL_RELIABILITY",
+    "name": "Internal transfer reliability (0-1)",
+    "value": 0.98,
+    "description": "Reliability assumed for stock already inside the network."
+  },
+  {
+    "id": "WEIGHT_COST",
+    "name": "Decision weight: cost efficiency",
+    "value": 0.25,
+    "description": "Share of the final score."
+  },
+  {
+    "id": "WEIGHT_FEASIBILITY",
+    "name": "Decision weight: delivery feasibility",
+    "value": 0.25,
+    "description": "Share of the final score."
+  },
+  {
+    "id": "WEIGHT_RELIABILITY",
+    "name": "Decision weight: supplier reliability",
+    "value": 0.15,
+    "description": "Share of the final score."
+  },
+  {
+    "id": "WEIGHT_CUSTOMER",
+    "name": "Decision weight: customer impact",
+    "value": 0.2,
+    "description": "Share of the final score."
+  },
+  {
+    "id": "WEIGHT_RISK",
+    "name": "Decision weight: operational risk",
+    "value": 0.15,
+    "description": "Share of the final score."
+  },
+  {
+    "id": "LATE_DAY_SCORE_PENALTY",
+    "name": "Delivery score lost per late day (points)",
+    "value": 20.0,
+    "description": "Used by delivery feasibility scoring."
+  },
+  {
+    "id": "RISK_TRANSFER_LEG",
+    "name": "Risk points per transfer leg",
+    "value": 10.0,
+    "description": "Operational complexity of moving stock."
+  },
+  {
+    "id": "RISK_EXTERNAL_PROCUREMENT",
+    "name": "Risk points for external procurement",
+    "value": 20.0,
+    "description": "Dependence on a supplier commitment."
+  },
+  {
+    "id": "RISK_SPLIT_SHIPMENT",
+    "name": "Risk points for a split shipment",
+    "value": 15.0,
+    "description": "Two deliveries to coordinate."
+  },
+  {
+    "id": "RISK_DELAYED_PO_DEPENDENCY",
+    "name": "Risk points when relying on a delayed PO",
+    "value": 40.0,
+    "description": "Supply already behind schedule."
+  },
+  {
+    "id": "SPLIT_PRORATE_PENALTY",
+    "name": "Prorate SLA penalty on split shipments (1/0)",
+    "value": 1.0,
+    "description": "Penalty applies to the late share of the order."
+  },
+  {
+    "id": "ANOMALY_MIN_SAMPLES",
+    "name": "Minimum baseline samples for z-score",
+    "value": 6.0,
+    "description": "Below this no statistical anomaly is raised."
+  },
+  {
+    "id": "ANOMALY_Z_THRESHOLD",
+    "name": "z-score that flags an anomaly",
+    "value": 2.0,
+    "description": "HIGH severity from this value."
+  },
+  {
+    "id": "ANOMALY_Z_CRITICAL",
+    "name": "z-score for critical anomaly",
+    "value": 3.0,
+    "description": "CRITICAL severity from this value."
+  },
+  {
+    "id": "ANOMALY_MIN_ABS_DELTA",
+    "name": "Minimum delay-rate increase to flag",
+    "value": 0.05,
+    "description": "Guards against flat baselines (zero std-dev)."
+  },
+  {
+    "id": "SIMILARITY_MIN_SCORE",
+    "name": "Minimum TF-IDF similarity to report",
+    "value": 0.1,
+    "description": "Cosine similarity cut-off for similar incidents."
+  },
+  {
+    "id": "PRIORITY_FINANCIAL_SCALE",
+    "name": "Daily SLA exposure that maxes the financial score (USD)",
+    "value": 8000.0,
+    "description": "Used by the rescue priority score."
+  },
+  {
+    "id": "PRIORITY_TIME_HORIZON_HOURS",
+    "name": "Hours-to-due horizon for time sensitivity",
+    "value": 96.0,
+    "description": "Orders due sooner score higher."
+  }
+]

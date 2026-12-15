@@ -1,0 +1,2 @@
+id,scenario_id,order_id,supplier_id,product_id,purchase_order_id,group_id,root_cause_id,title,status,severity,priority_score,created_at,resolved_at,workflow_thread_id,detection_evidence,investigation,decision,execution,communications,learning,escalation_required
+INC-1001,SCENARIO_1,ORD-1024,SUP-001,PROD-101,PO-001,,PO-001,Supply disruption affecting ORD-1024,DETECTED,CRITICAL,0,2026-12-14 16:27:28.077300+00:00,,,,,,,,,False

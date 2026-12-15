@@ -1,0 +1,6 @@
+id,name,unit_cost,category
+PROD-101,ProBook X1 Enterprise Laptop (SKU-ENT-LTP-X1),1800.0,Computing
+PROD-102,UltraSharp 4K Enterprise Monitor (SKU-ENT-MON-4K),620.0,Displays
+PROD-108,42U Server Cabinet (SKU-ENT-SRV-C42),1450.0,Infrastructure
+PROD-112,Industrial Barcode Scanner (SKU-ENT-SCN-I7),480.0,Operations
+PROD-115,AI Tensor Accelerator (SKU-ENT-GPU-T9),9200.0,Computing

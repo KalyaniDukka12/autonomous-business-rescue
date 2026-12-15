@@ -1,0 +1,8 @@
+id,supplier_id,product_id,lead_time_days,expedite_premium_pct,available_capacity
+1,SUP-002,PROD-101,2,0.15,600
+2,SUP-003,PROD-101,1,0.28,300
+3,SUP-002,PROD-102,2,0.15,600
+4,SUP-003,PROD-102,1,0.28,300
+5,SUP-004,PROD-108,1,0.45,200
+6,SUP-002,PROD-112,2,0.15,400
+7,SUP-003,PROD-115,1,0.28,0

@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "order_id": "ORD-1024",
+    "product_id": "PROD-101",
+    "quantity": 500,
+    "fulfilled_quantity": 0
+  },
+  {
+    "id": 2,
+    "order_id": "ORD-1025",
+    "product_id": "PROD-102",
+    "quantity": 80,
+    "fulfilled_quantity": 0
+  },
+  {
+    "id": 3,
+    "order_id": "ORD-1028",
+    "product_id": "PROD-102",
+    "quantity": 60,
+    "fulfilled_quantity": 0
+  },
+  {
+    "id": 4,
+    "order_id": "ORD-1031",
+    "product_id": "PROD-102",
+    "quantity": 60,
+    "fulfilled_quantity": 0
+  },
+  {
+    "id": 5,
+    "order_id": "ORD-1035",
+    "product_id": "PROD-108",
+    "quantity": 70,
+    "fulfilled_quantity": 0
+  },
+  {
+    "id": 6,
+    "order_id": "ORD-1040",
+    "product_id": "PROD-112",
+    "quantity": 120,
+    "fulfilled_quantity": 0
+  },
+  {
+    "id": 7,
+    "order_id": "ORD-1045",
+    "product_id": "PROD-115",
+    "quantity": 40,
+    "fulfilled_quantity": 0
+  }
+]

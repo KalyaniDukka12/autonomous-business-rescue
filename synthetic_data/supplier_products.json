@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "supplier_id": "SUP-002",
+    "product_id": "PROD-101",
+    "lead_time_days": 2,
+    "expedite_premium_pct": 0.15,
+    "available_capacity": 600
+  },
+  {
+    "id": 2,
+    "supplier_id": "SUP-003",
+    "product_id": "PROD-101",
+    "lead_time_days": 1,
+    "expedite_premium_pct": 0.28,
+    "available_capacity": 300
+  },
+  {
+    "id": 3,
+    "supplier_id": "SUP-002",
+    "product_id": "PROD-102",
+    "lead_time_days": 2,
+    "expedite_premium_pct": 0.15,
+    "available_capacity": 600
+  },
+  {
+    "id": 4,
+    "supplier_id": "SUP-003",
+    "product_id": "PROD-102",
+    "lead_time_days": 1,
+    "expedite_premium_pct": 0.28,
+    "available_capacity": 300
+  },
+  {
+    "id": 5,
+    "supplier_id": "SUP-004",
+    "product_id": "PROD-108",
+    "lead_time_days": 1,
+    "expedite_premium_pct": 0.45,
+    "available_capacity": 200
+  },
+  {
+    "id": 6,
+    "supplier_id": "SUP-002",
+    "product_id": "PROD-112",
+    "lead_time_days": 2,
+    "expedite_premium_pct": 0.15,
+    "available_capacity": 400
+  },
+  {
+    "id": 7,
+    "supplier_id": "SUP-003",
+    "product_id": "PROD-115",
+    "lead_time_days": 1,
+    "expedite_premium_pct": 0.28,
+    "available_capacity": 0
+  }
+]

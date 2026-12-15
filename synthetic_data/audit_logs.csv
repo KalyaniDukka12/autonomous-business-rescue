@@ -1,0 +1,2 @@
+id,incident_id,agent,action,details,created_at
+1,INC-1001,data,SCENARIO_TRIGGERED,"{'scenario_id': 'SCENARIO_1', 'incident_ids': ['INC-1001']}",2026-12-14 16:27:28.077300

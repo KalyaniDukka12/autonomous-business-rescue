@@ -1,0 +1,17 @@
+[
+  {
+    "id": "WH-001",
+    "name": "Chicago Central Hub",
+    "region": "Midwest"
+  },
+  {
+    "id": "WH-002",
+    "name": "Newark East Coast FC",
+    "region": "Northeast"
+  },
+  {
+    "id": "WH-003",
+    "name": "Dallas Southwest Distribution",
+    "region": "Southwest"
+  }
+]

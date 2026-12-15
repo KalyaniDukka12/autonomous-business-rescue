@@ -1,0 +1,26 @@
+[
+  {
+    "id": "INC-1001",
+    "scenario_id": "SCENARIO_1",
+    "order_id": "ORD-1024",
+    "supplier_id": "SUP-001",
+    "product_id": "PROD-101",
+    "purchase_order_id": "PO-001",
+    "group_id": null,
+    "root_cause_id": "PO-001",
+    "title": "Supply disruption affecting ORD-1024",
+    "status": "DETECTED",
+    "severity": "CRITICAL",
+    "priority_score": 0,
+    "created_at": "2026-12-14 16:27:28.077300+00:00",
+    "resolved_at": null,
+    "workflow_thread_id": null,
+    "detection_evidence": null,
+    "investigation": null,
+    "decision": null,
+    "execution": null,
+    "communications": null,
+    "learning": null,
+    "escalation_required": false
+  }
+]

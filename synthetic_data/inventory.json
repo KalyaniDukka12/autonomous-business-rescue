@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "product_id": "PROD-101",
+    "warehouse_id": "WH-001",
+    "quantity": 300,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 2,
+    "product_id": "PROD-101",
+    "warehouse_id": "WH-002",
+    "quantity": 100,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 3,
+    "product_id": "PROD-101",
+    "warehouse_id": "WH-003",
+    "quantity": 0,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 4,
+    "product_id": "PROD-102",
+    "warehouse_id": "WH-001",
+    "quantity": 0,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 5,
+    "product_id": "PROD-102",
+    "warehouse_id": "WH-002",
+    "quantity": 0,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 6,
+    "product_id": "PROD-102",
+    "warehouse_id": "WH-003",
+    "quantity": 0,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 7,
+    "product_id": "PROD-108",
+    "warehouse_id": "WH-001",
+    "quantity": 20,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 8,
+    "product_id": "PROD-108",
+    "warehouse_id": "WH-002",
+    "quantity": 0,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 9,
+    "product_id": "PROD-108",
+    "warehouse_id": "WH-003",
+    "quantity": 0,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 10,
+    "product_id": "PROD-112",
+    "warehouse_id": "WH-001",
+    "quantity": 40,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 11,
+    "product_id": "PROD-112",
+    "warehouse_id": "WH-002",
+    "quantity": 0,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 12,
+    "product_id": "PROD-112",
+    "warehouse_id": "WH-003",
+    "quantity": 150,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 13,
+    "product_id": "PROD-115",
+    "warehouse_id": "WH-001",
+    "quantity": 5,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 14,
+    "product_id": "PROD-115",
+    "warehouse_id": "WH-002",
+    "quantity": 0,
+    "reserved_quantity": 0
+  },
+  {
+    "id": 15,
+    "product_id": "PROD-115",
+    "warehouse_id": "WH-003",
+    "quantity": 0,
+    "reserved_quantity": 0
+  }
+]
